@@ -4,6 +4,12 @@ What I learned, in plain words. Newest first. Re-read before interviews.
 
 ---
 
+## 2026-12-04: KQL warm-up (suspicious login)
+- `where` = throw away sticky notes I don't want (rows). `project` = cover up lines (columns). `where` keeps *every* row that passes the test, not just one.
+- Column names are case-sensitive: `| where Country == "Russia"` (capital C, match the header).
+- Investigating a 3 AM login from Russia: go by facts, not assumptions. One failed try then success is **not** brute force (that's many tries); it points to a leaked/reused password.
+- Containment: disable the account (don't delete it: evidence + the real user), reset the password, sign out sessions, check if the user is traveling or on a VPN, then escalate per the playbook. MFA-for-everyone goes in the report.
+
 ## 2026-11-23: My first Python script (Mission 4, steps 1-3)
 
 - `with open("auth.log") as f:` + `for line in f:` = open the guest book, read it one line at a time
