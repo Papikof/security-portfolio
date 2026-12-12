@@ -4,6 +4,12 @@ What I learned, in plain words. Newest first. Re-read before interviews.
 
 ---
 
+## 2026-12-12: The logic behind scripts
+- Every script = **Read, Filter, Grab, Count, Report**. Like sorting mail: grab the pile, keep the bills, pull out the amount, stack them, tell someone the total.
+- A computer is fast but dumb. I decide the rules, the script repeats them on 50,000 lines.
+- "Is this ticket old?" is too fuzzy. "Has this ticket been open more than 30 days?" is a rule a script can check. Turning fuzzy ideas into rules with numbers is scripting AND GRC.
+- Count or contents? `len(ips)` = how many (2). `print(ips)` = what's in the bag (`['10.0.0.5', '10.0.0.7']`).
+
 ## 2026-12-04: KQL warm-up (suspicious login)
 - `where` = throw away sticky notes I don't want (rows). `project` = cover up lines (columns). `where` keeps *every* row that passes the test, not just one.
 - Column names are case-sensitive: `| where Country == "Russia"` (capital C, match the header).
